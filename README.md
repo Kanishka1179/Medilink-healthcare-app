@@ -836,7 +836,7 @@ This project is licensed under the **MIT License**.
 
 - **Documentation**: Check `docs/` folder for detailed guides
 - **Issues**: Open an issue on GitHub
-- **Email**: [Your contact email]
+- **Email**: Kanishkaarora194@gmail.com
 
 ---
 
